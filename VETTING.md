@@ -115,3 +115,9 @@ DR3-based candidate list should be treated as superseded.
 Sync TAP 408s and async jobs ABORTED on gaia_source x all_source_rvs
 joins — archive overloaded in first week after DR4 release.
 giants_dr4.py + tap_async.py ready; retry when archive calms down.
+
+## Status 2026-12-08 end of day
+DR4 rerun on hold (Marshall's call): ESA archive sync 408s, async jobs
+ABORTED, Heidelberg mirror (gaia.ari.uni-heidelberg.de) hangs and
+disconnects — post-release saturation. Scripts ready: giants_dr4.py
+(gaia_source chunks + RVS id batches), tap_async.py. Retry in a few days.
