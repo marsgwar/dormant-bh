@@ -17,3 +17,11 @@ had an incorrect Gaia orbit. Stage 1 mass function alone is not enough;
 significance/goodness-of-fit cuts and the AMRF/flux-ratio test matter, and
 the remaining discovery space is likely Gaia DR4 epoch astrometry and
 summary-diagnostic (RUWE + RV scatter) searches.
+
+## SB1 channel (2026-12-08)
+42 SB1s with spectroscopic mass function > 3 Msun (sb1.py). Most have hot,
+massive primaries (B/Be stars) where a luminous companion is expected.
+The best solar-type case, 4060365702574410752 (f=9.8, P=518 d, 428 pc),
+and the top case 2226444358294583680 (f=41.6) are both in Simon et al.
+2026's follow-up sample, whose conclusion covers them: Gaia orbits
+incorrect for all candidates above 2 Msun except BH1/BH2/NS1.
