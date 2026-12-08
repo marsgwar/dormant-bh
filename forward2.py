@@ -12,8 +12,9 @@ m1 = df.mass_flame.fillna(1.3).values
 L1 = (df.radius_gspphot.fillna(10).values**2) * (df.teff_gspphot.values/5778)**4
 plx = df.parallax.values
 amp_obs = df.rv_amplitude_robust.values
-sigma_al = 0.15 * 10**(0.2*(df.phot_g_mean_mag.values-12))
-a0_obs = np.sqrt(np.maximum(df.ruwe.values**2-1, 0.01)) * sigma_al * np.sqrt(2)
+# measured astrometric excess noise (mas) instead of RUWE-derived guess;
+# rms photocenter displacement ~ a0/sqrt(2) for a circular orbit
+a0_obs = df.astrometric_excess_noise.fillna(0.1).values * np.sqrt(2)
 
 m2g = np.geomspace(0.1, 30, 45)
 Pg = np.geomspace(50, 5000, 45)          # days

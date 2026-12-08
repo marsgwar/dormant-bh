@@ -96,3 +96,9 @@ Our model on Mueller-Horn's 1,088 fitcpMass>3 candidates: median score
 114/180 (63%) score >0.5 with us. Agreement is real but modest —
 the two models weight RUWE vs RV differently and our crude
 RUWE-to-photocenter step likely drives most disagreement.
+
+## RUWE fix (2026-12-08)
+Replaced guessed sigma_AL with measured astrometric_excess_noise
+(a0_obs = excess_noise*sqrt2). Effect: p_bh>0.5 drops 126 -> 61,
+clean follow-up list 76 -> 28 (27 overlap). Top candidate unchanged
+(504349247836603648, 0.97). The crude version was inflating scores.

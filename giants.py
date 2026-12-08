@@ -10,7 +10,7 @@ for lo,hi in [(1,1.5),(1.5,2),(2,3),(3,5),(5,20)]:
     q=f"""
     SELECT g.source_id, g.ra, g.dec, g.parallax, g.phot_g_mean_mag, g.bp_rp,
            g.ruwe, g.radial_velocity, g.radial_velocity_error,
-           g.rv_amplitude_robust, g.rv_nb_transits, g.non_single_star,
+           g.rv_amplitude_robust, g.rv_nb_transits, g.non_single_star, g.astrometric_excess_noise, g.ipd_frac_multi_peak,
            a.teff_gspphot, a.logg_gspphot, a.mass_flame, a.radius_gspphot
     FROM gaiadr3.gaia_source AS g
     JOIN gaiadr3.astrophysical_parameters AS a ON g.source_id=a.source_id
