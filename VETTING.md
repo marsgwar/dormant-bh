@@ -59,3 +59,8 @@ any top-30. Gaia NSS: 2 of 30 have SB1 solutions with short periods
 (3034403916576392320 P=150 d; 3016524341376353920 P=21 d) vs model
 periods ~1700-2300 d — their RV scatter is explained by the short-period
 stellar companion; demote both. Remaining 28 have no NSS solution.
+
+## Archival RV check (2026-12-08)
+GALAH DR3 (DataCentral TAP) and APOGEE DR17 (SkyServer) cone searches:
+no matches for any top-30 giant. No archival RV epochs available;
+confirmation requires new spectroscopy or Gaia DR4.
