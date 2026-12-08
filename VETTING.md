@@ -52,3 +52,10 @@ Caveats: RUWE-to-a0 conversion crude (sigma_AL guess), huge-RUWE sources
 may be resolved doubles/triples, no eccentricity/inclination marginalisation
 beyond median factors, priors flat in log m2/log P. Candidates are
 follow-up targets, not detections.
+
+## Cross-match top 30 giants (2026-12-08)
+VizieR A&A 709/A62 unreachable (CDS unavailable). SIMBAD: no matches for
+any top-30. Gaia NSS: 2 of 30 have SB1 solutions with short periods
+(3034403916576392320 P=150 d; 3016524341376353920 P=21 d) vs model
+periods ~1700-2300 d — their RV scatter is explained by the short-period
+stellar companion; demote both. Remaining 28 have no NSS solution.
