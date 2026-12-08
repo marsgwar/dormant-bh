@@ -1,2 +1,5 @@
 .venv/
 __pycache__/
+candidates_giants.csv
+candidates_giants_scored.csv
+candidates_giants_posterior.csv

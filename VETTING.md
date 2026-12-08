@@ -42,3 +42,13 @@ any (RUWE, RV amp) pair consistent with f>3 at some period. v1 does not
 rank. A discriminating model needs: period prior + integration (not
 max), luminous-companion alternative (flux dilutes photocenter), and
 proper astrometric noise per source. That is the A&A 709 MCMC.
+
+## Forward model v2 (2026-12-08)
+forward2.py: grid integration over (m2, P), dark vs luminous companion
+branches with flux dilution, lognormal likelihoods on RV amplitude and
+RUWE-implied astrometric excess. Of 9,407 giants: 126 with P(m2>3)>0.5,
+10 with >0.9. Top: 504349247836603648 (p=0.99, m2~18, P~2300 d, 771 pc).
+Caveats: RUWE-to-a0 conversion crude (sigma_AL guess), huge-RUWE sources
+may be resolved doubles/triples, no eccentricity/inclination marginalisation
+beyond median factors, priors flat in log m2/log P. Candidates are
+follow-up targets, not detections.
