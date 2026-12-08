@@ -102,3 +102,11 @@ Replaced guessed sigma_AL with measured astrometric_excess_noise
 (a0_obs = excess_noise*sqrt2). Effect: p_bh>0.5 drops 126 -> 61,
 clean follow-up list 76 -> 28 (27 overlap). Top candidate unchanged
 (504349247836603648, 0.97). The crude version was inflating scores.
+
+## Gaia DR4 check (2026-12-08; DR4 released 2026-12-02)
+DR4 has a dedicated bh_two_body_orbit table: 126 systems, incl. Gaia
+BH1 (f_astro_lower=7.4). None of our 28 follow-up candidates is in it.
+Four appear in DR4 nss_masses with m2_lower 0.26-0.96 Msun — luminous
+companions, demoted (incl. 1914287681406321024, one of the two
+Mueller-Horn overlaps). Full DR4 rerun of all channels is the next step;
+DR3-based candidate list should be treated as superseded.
