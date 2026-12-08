@@ -64,3 +64,11 @@ stellar companion; demote both. Remaining 28 have no NSS solution.
 GALAH DR3 (DataCentral TAP) and APOGEE DR17 (SkyServer) cone searches:
 no matches for any top-30 giant. No archival RV epochs available;
 confirmation requires new spectroscopy or Gaia DR4.
+
+## Validation (2026-12-08)
+forward2 posterior on known systems: Gaia BH2 P(m2>3)=0.54, Gaia BH1
+0.36 (no rv_amplitude_robust; main-sequence primary, outside giants
+selection), refuted 6281... 0.005, refuted SB1 4060... 0.000.
+Directionally correct — true BHs score orders of magnitude above
+refuted candidates — but absolute probabilities are not calibrated
+(true BHs should be ~1). Treat p_bh as a ranking score, not a probability.
