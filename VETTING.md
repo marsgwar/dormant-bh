@@ -110,3 +110,8 @@ Four appear in DR4 nss_masses with m2_lower 0.26-0.96 Msun — luminous
 companions, demoted (incl. 1914287681406321024, one of the two
 Mueller-Horn overlaps). Full DR4 rerun of all channels is the next step;
 DR3-based candidate list should be treated as superseded.
+
+## DR4 rerun attempt (2026-12-08)
+Sync TAP 408s and async jobs ABORTED on gaia_source x all_source_rvs
+joins — archive overloaded in first week after DR4 release.
+giants_dr4.py + tap_async.py ready; retry when archive calms down.
