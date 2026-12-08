@@ -33,3 +33,12 @@ stellar binaries (top amplitudes >100 km/s). Ranking BH candidates here
 needs the forward-modelling step of A&A 709, A62 (2026): simulate Gaia
 observables over companion mass/period and infer posteriors. That is the
 next build if this channel continues.
+
+## Forward model v1 (2026-12-08)
+forward.py grids period, predicts RV mass function and photocenter from
+K~amp/2, compares with RUWE-implied astrometric excess. Result: score
+saturates at 1.0 for hundreds of giants — period freedom makes almost
+any (RUWE, RV amp) pair consistent with f>3 at some period. v1 does not
+rank. A discriminating model needs: period prior + integration (not
+max), luminous-companion alternative (flux dilutes photocenter), and
+proper astrometric noise per source. That is the A&A 709 MCMC.
