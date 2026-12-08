@@ -80,3 +80,12 @@ refuted candidates — but absolute probabilities are not calibrated
   0.1-0.5 -> 43%; >0.5 -> 100%. Caveat: simulation shares the model's
   assumptions, so this tests self-consistency, not real-world calibration.
   Real calibration needs the A&A catalog overlap or spectroscopic truth set.
+
+## Mueller-Horn et al. 2026 overlap (2026-12-08, via CfA VizieR mirror)
+J/A+A/709/A62 table1: 21,028 RGB systems, 1,088 with fitcpMass>3.
+Only 2 of our 76 follow-up candidates appear in their table
+(1914287681406321024: their fitcpMass=10.6, MassSigni=1.0;
+3518784414039815680: 5.7, 0.8) — both agree BH-mass. Low overlap
+reflects different selection (our <1kpc, G<13, RUWE>2, amp>10 cuts),
+not necessarily disagreement; most of our candidates were never in
+their parent sample.
