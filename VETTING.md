@@ -72,3 +72,11 @@ selection), refuted 6281... 0.005, refuted SB1 4060... 0.000.
 Directionally correct — true BHs score orders of magnitude above
 refuted candidates — but absolute probabilities are not calibrated
 (true BHs should be ~1). Treat p_bh as a ranking score, not a probability.
+
+## Model improvements (2026-12-08)
+- Double-star check: 17/50 top candidates have ipd_frac_multi_peak>10
+  (likely resolved doubles) — apply this cut before follow-up.
+- Injection-recovery (600 sims, 50% BH): score<0.1 -> 3% true BH;
+  0.1-0.5 -> 43%; >0.5 -> 100%. Caveat: simulation shares the model's
+  assumptions, so this tests self-consistency, not real-world calibration.
+  Real calibration needs the A&A catalog overlap or spectroscopic truth set.
