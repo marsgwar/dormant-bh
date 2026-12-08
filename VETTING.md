@@ -89,3 +89,10 @@ Only 2 of our 76 follow-up candidates appear in their table
 reflects different selection (our <1kpc, G<13, RUWE>2, amp>10 cuts),
 not necessarily disagreement; most of our candidates were never in
 their parent sample.
+
+## Reverse validation (2026-12-08)
+Our model on Mueller-Horn's 1,088 fitcpMass>3 candidates: median score
+0.31, 226/1088 (21%) score >0.5. Among their MassSigni>0.9 subset,
+114/180 (63%) score >0.5 with us. Agreement is real but modest —
+the two models weight RUWE vs RV differently and our crude
+RUWE-to-photocenter step likely drives most disagreement.
