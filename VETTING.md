@@ -25,3 +25,11 @@ The best solar-type case, 4060365702574410752 (f=9.8, P=518 d, 428 pc),
 and the top case 2226444358294583680 (f=41.6) are both in Simon et al.
 2026's follow-up sample, whose conclusion covers them: Gaia orbits
 incorrect for all candidates above 2 Msun except BH1/BH2/NS1.
+
+## RUWE+RV-scatter giants (2026-12-08)
+9,407 giants within 1 kpc with ruwe>2 and rv_amplitude_robust>10 km/s
+(giants.py). Raw ranking by RV amplitude is dominated by ordinary
+stellar binaries (top amplitudes >100 km/s). Ranking BH candidates here
+needs the forward-modelling step of A&A 709, A62 (2026): simulate Gaia
+observables over companion mass/period and infer posteriors. That is the
+next build if this channel continues.
