@@ -130,3 +130,14 @@ field; #3 1997327884784635776 is a visual double (G=14.2 companion at
 (dr4_neighbor_check.csv): cone search DR4 for bright (within 3 mag)
 neighbors <10.8 arcsec — only #3 has one. DR4 RUWE by rank: #2 holds at
 49, #4 rises to 55.6, #7 collapses to 1.0 (dead), several halve.
+
+## Top candidate manual checks (2026-12-09)
+New #1 by DR4 RUWE: 2174128495546481408 (RUWE 55.6, score 0.88).
+Marshall pulled the Gaia archive single-object view: epoch RVs swing
+coherently ~-50 to -140 km/s (dips near days 2250/3350, ~1,100-day
+period hint), epoch photometry flat G~12.85 2014-2020 no eclipses,
+RVS single Ca II triplet, field visually clean. Dormant-companion
+profile; not proof (faint low-mass star could hide). Distance
+uncertain 300-600 pc (parallax corrupted by orbit). Shortlist CSV:
+dr4_neighbor_check.csv; re-ranked list delivered to Marshall.
+DR4 bulk rerun still aborted 2026-12-09 afternoon.
