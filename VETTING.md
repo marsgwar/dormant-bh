@@ -121,3 +121,12 @@ DR4 rerun on hold (Marshall's call): ESA archive sync 408s, async jobs
 ABORTED, Heidelberg mirror (gaia.ari.uni-heidelberg.de) hangs and
 disconnects — post-release saturation. Scripts ready: giants_dr4.py
 (gaia_source chunks + RVS id batches), tap_async.py. Retry in a few days.
+
+## Visual / neighbor check (2026-12-09)
+Marshall eyeballed PanSTARRS fields in WorldWide Telescope: #1
+504349247836603648 isolated; #2 1832947215642101248 isolated in crowded
+field; #3 1997327884784635776 is a visual double (G=14.2 companion at
+2.9 arcsec, confirmed in image) — demoted. Catalog version for all 28
+(dr4_neighbor_check.csv): cone search DR4 for bright (within 3 mag)
+neighbors <10.8 arcsec — only #3 has one. DR4 RUWE by rank: #2 holds at
+49, #4 rises to 55.6, #7 collapses to 1.0 (dead), several halve.
