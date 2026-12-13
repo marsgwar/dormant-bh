@@ -141,3 +141,25 @@ profile; not proof (faint low-mass star could hide). Distance
 uncertain 300-600 pc (parallax corrupted by orbit). Shortlist CSV:
 dr4_neighbor_check.csv; re-ranked list delivered to Marshall.
 DR4 bulk rerun still aborted 2026-12-09 afternoon.
+
+## DR4 rerun and rescoring (2026-12-11/12)
+Native DR4 giants rerun via Gaia@AIP mirror (ESA saturated):
+stage 1 60,323 rows, stage 2 (RV scatter) 25,059, red giants
+(logg<3.5, Teff<5500) 1,335. Initial scoring on
+rv_amplitude_robust: 240 above 0.5, clean list 82. Vetting:
+17/82 bright neighbors <11 arcsec, 27 SIMBAD entries (top scorer
+is an eclipsing binary, V* IR Aps), 9/49 clean survivors have VSX
+variable matches (top clean scorer is a rotating variable),
+APOGEE covers none, LAMOST 7 survivors with no killing RV.
+Epoch-RV statistics then showed rv_amplitude_robust inflated for
+some stars (e.g. range 20.4 km/s vs amplitude 136.6; tail to 11x).
+Rescoring on trimmed epoch-RV range: 149 above 0.5, clean 37;
+intersect with vetting-clean 40 gives 11 final candidates
+(final11_deep_vet.csv). Deep vetting: WISE colors ~0 for all;
+Gaia+ZTF photometry flat for 4517581502584265088,
+1978830628881236608, 4314199815963422848; ZTF strongly variable
+for 6280469001210450816 and 3399225070121831424 (filter-mixed,
+suspect); 4202559665880913024 has one deep single-night dip in
+both ZTF filters; 149587255586055168 saturates ZTF (G=11.35) but
+Gaia photometry is quiet. Prior top candidate 2174128495546481408
+rescores 0.79, outside giant cuts at logg=3.64.

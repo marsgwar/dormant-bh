@@ -1,32 +1,41 @@
-# Draft RNAAS-style note: A dormant black hole candidate from Gaia RUWE+RV giants
+# Draft note: Dormant black-hole candidates from Gaia DR4 RUWE+RV giants
 
-## Title (working)
-Gaia 2174128495546481408: a red giant with a massive dark companion candidate
+## Working title
+Eleven dormant black-hole candidates from a Gaia DR4 red-giant search
 
-## Abstract skeleton
-- Method: forward-model scoring of Gaia DR3 giants (RUWE + RV amplitude),
-  dark vs luminous companion branches; 28-candidate clean list.
-- DR4 update: neighbor/visual vetting demoted 1, RUWE collapse killed 1;
-  top candidate 2174128495546481408 (RUWE 55.6 in DR4).
-- Manual vetting: coherent epoch-RV swing -50..-140 km/s, flat Gaia +
-  ASAS-SN photometry (RMS 0.016 mag, 147 epochs), single-lined RVS,
-  no WISE excess, no SIMBAD entry, clean PanSTARRS field.
-- Claim: dormant-companion candidate; mass function ~10 Msun (rough,
-  P~1100 d, K~45 km/s); spectroscopic follow-up requested.
+## Abstract (draft)
+We search Gaia DR4 for dormant stellar-mass black holes using red
+giants that show both astrometric excess (RUWE) and radial-velocity
+scatter. A forward model scores 1,335 giants by the posterior
+weight for a companion above 3 Msun, comparing dark and luminous
+companion branches with photocenter flux dilution. We show that
+DR4's rv_amplitude_robust is inflated for a subset of stars (up to
+11x the epoch-RV range) and rescore using trimmed epoch-RV ranges.
+After vetting against bright neighbors, SIMBAD, the VSX variable
+catalog, archival spectra, Gaia/ZTF photometry, and WISE colors,
+11 candidates remain, none in Gaia's DR4 black-hole table. The
+cleanest show flat photometry at the 0.02 mag level over thousands
+of ZTF epochs. These are follow-up targets, not detections;
+spectroscopy will decide.
 
 ## Sections
-1. Introduction: dormant BH census, Gaia BH1-BH27 context, giants channel gap
-2. Selection: pipeline summary, validation (BH1/BH2 recovery, refuted = low)
-3. Candidate: properties table (coords, G, Teff, RUWE DR3/DR4, RV stats)
-4. Vetting: visual, photometry, spectrum, IR, literature
-5. Orbit estimate: mass function, period hint, distance uncertainty
-6. Discussion: luminous-companion alternatives, what follow-up decides it
-7. Acknowledgments: Gaia, ASAS-SN, PanSTARRS, WISE
+1. Introduction: dormant BH census (Gaia BH1-BH27), why giants
+2. Selection and scoring: cuts, forward model, validation
+   (BH1/BH2 recovery, refuted candidates score low,
+   Mueller-Horn et al. 2026 comparison)
+3. The rv_amplitude_robust problem: evidence and correction
+4. Vetting funnel: 60,323 -> 25,059 -> 1,335 -> 82 -> 49 -> 40 -> 11
+5. The 11 candidates: table and per-star notes; the DR3-era
+   candidate 2174128495546481408 as a worked example
+6. Discussion: false-positive channels, what one spectrum decides,
+   observing windows
+7. Acknowledgments: Gaia, Gaia@AIP, ASAS-SN, ZTF, PanSTARRS, WISE,
+   LAMOST
 
 ## TODO before submission
-- [ ] Native DR4 rerun (archive saturation Dec 9; retry in days)
-- [ ] Digitize/fit epoch RVs properly (archive single-object data download)
-- [ ] Formal mass-function posterior with eccentricity marginalisation
-- [ ] Check candidate vs DR4 bh_two_body_orbit 111-candidate list (done: absent)
-- [ ] Ground-based spectrum via collaborator (optional, strengthens)
-- [ ] Figures: field image, RV curve, ASAS-SN light curve, score distribution
+- [x] Native DR4 rerun and rescoring (2026-12-12)
+- [ ] Ground-based spectrum of at least one candidate (strengthens)
+- [ ] Formal mass-function posteriors, eccentricity marginalised
+- [ ] Digitize/fit epoch RVs where archive data allow
+- [ ] Figures: vetting funnel, score distribution, field images,
+      ZTF light curves, RV-range vs amplitude_robust scatter

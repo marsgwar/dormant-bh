@@ -5,3 +5,10 @@ candidates_giants_scored.csv
 candidates_giants_posterior.csv
 mueller_horn_table1.csv
 mh_candidates_scored.csv
+candidates_*.csv
+aip_*.csv
+ztf_*.csv
+apxp_batches/
+rvs_dr4_batches/
+followup_list_dr4_precross.csv
+*.parquet
