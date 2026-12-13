@@ -163,3 +163,13 @@ suspect); 4202559665880913024 has one deep single-night dip in
 both ZTF filters; 149587255586055168 saturates ZTF (G=11.35) but
 Gaia photometry is quiet. Prior top candidate 2174128495546481408
 rescores 0.79, outside giant cuts at logg=3.64.
+
+2026-12-13: The single-night ZTF dip on 4202559665880913024
+(MJD 59302, ~1.3-2.4 mag in both filters) is a PSF-fit artifact,
+not an eclipse: those two epochs are the extreme chi/sharp
+outliers of the 1,045-epoch light curve (chi 8.53/4.27 vs medians
+~0.5; next-highest 2.15/1.94), with normal brightness two nights
+before and three nights after. The star stays in the
+clean-profile group. (Other stars in the same exposures were not
+checked, so this is strong evidence, not proof of a field-wide
+cause.)
