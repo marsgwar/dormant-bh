@@ -1,45 +1,54 @@
-# Dormant black-hole candidate search
+# Dormant black-hole candidates from Gaia DR4
 
-A search for dormant (non-accreting) stellar-mass black holes in Gaia
-data. Everything here produces *follow-up targets*, not detections:
-a candidate is a star whose motion implies a massive, dark companion,
-and confirmation requires new spectroscopy.
+A search for dormant (non-accreting) stellar-mass black holes in
+Gaia DR4 data. Everything here produces *follow-up targets*, not
+detections. A candidate is a star whose motion implies a massive,
+dark companion. Confirmation requires new spectroscopy.
 
-## Method in one paragraph
+## Method
 
-A dormant black hole betrays itself only through gravity: its
+A dormant black hole betrays itself only through gravity. Its
 companion star wobbles. We look for red giants within 1 kpc that
-wobble in two independent ways at once — astrometrically (Gaia's
-RUWE / astrometric excess noise, the photocenter moving on the sky)
-and spectroscopically (radial-velocity scatter). A forward model
-simulates both observables over companion mass and orbital period,
-for a dark companion and for a luminous one (whose light dilutes the
-photocenter motion), and scores each star by how much of the
-posterior sits above 3 solar masses. Scores are rankings, not
-calibrated probabilities.
+wobble in two independent ways at once. The first is astrometric.
+Gaia's RUWE and astrometric excess noise trace the photocenter
+moving on the sky. The second is spectroscopic. The radial
+velocities scatter from epoch to epoch.
 
-## What we found
+A forward model simulates both observables over companion mass and
+orbital period. It runs twice for each star. One run assumes a
+dark companion. The other assumes a luminous companion. A luminous
+companion dilutes the photocenter wobble because its light pulls
+the photocenter toward itself. A dark companion does not. The
+score is how much of the posterior sits above 3 solar masses.
+Scores are rankings, not calibrated probabilities.
 
-**Gaia DR3 (2026-12-08).** Three channels were run. Astrometric
-orbits recovered Gaia BH1 on top (validating the method) but the
-best unknown was already refuted by follow-up spectroscopy;
-spectroscopic binaries were similarly mined out. The RUWE+RV giants
-channel produced a clean list of 28 candidates. None appears in
-Gaia DR4's black-hole table, so that list is superseded; it is kept
-for the record (`followup_list.csv`, `VETTING.md`).
+The selection starts from the same basic idea as Mueller-Horn
+et al. 2026 (A&A 709, A62). The scoring is different, as described
+above. Overlap with their candidate list is small because the
+selection differs. The two methods agree where both looked.
 
-**Gaia DR4 (2026-12-11/12).** The giants channel was rerun natively
-on DR4 (66 months vs 34), via the Gaia@AIP mirror while ESA's
-archive was saturated: 60,323 stars passed the astrometric cuts,
-25,059 also showed RV scatter, and 1,335 are red giants
-(log g < 3.5, Teff < 5500 K). One important correction emerged:
-DR4's `rv_amplitude_robust` is inflated for some stars (up to 11x
-the actual epoch-RV range), so final scores use the trimmed epoch-RV
-range from `vari_rad_vel_statistics` instead.
+## Selection funnel
 
-After scoring and vetting (bright neighbors, SIMBAD, VSX variable
-catalog, archival LAMOST/APOGEE/GALAH spectra, Gaia/ZTF photometry,
-WISE colors), **11 candidates** remain:
+The search ran natively on DR4 (66 months of data) in December
+2026, through the Gaia@AIP mirror while ESA's archive was
+saturated.
+
+- 60,323 stars passed the astrometric cuts: parallax 1-20 mas,
+  G < 13, BP-RP > 1, RUWE > 3.
+- 25,059 of those also showed radial-velocity scatter
+  (`rv_amplitude_robust` > 20 km/s).
+- 1,335 of those are red giants: log g < 3.5 and Teff < 5500 K.
+
+One correction mattered. DR4's `rv_amplitude_robust` is inflated
+for some stars, up to 11x the actual epoch-RV range. Final scores
+use the trimmed epoch-RV range from `vari_rad_vel_statistics`
+instead. Rescoring cut the clean list from 82 to 37.
+
+After scoring and vetting, **11 candidates** remain. Vetting
+checked bright neighbors, SIMBAD, the VSX variable catalog,
+archival LAMOST/APOGEE/GALAH spectra, Gaia and ZTF photometry,
+and WISE colors. None of the 11 is in Gaia's DR4 black-hole table.
+None has a VSX entry.
 
 | Gaia DR4 source_id | score | RA (deg) | Dec (deg) | dist (pc) | G | RUWE | RV range (km/s) |
 |---|---|---|---|---|---|---|---|
@@ -55,50 +64,72 @@ WISE colors), **11 candidates** remain:
 | 5984199172160085504 | 0.65 | 240.02 | -49.09 | 931 | 12.94 | 57.8 | 26 |
 | 4314199815963422848 | 0.63 | 286.09 | +13.14 | 602 | 11.72 | 15.5 | 37 |
 
-The cleanest profiles (flat Gaia+ZTF photometry, no catalog flags)
-are 4517581502584265088, 1978830628881236608, and
-4314199815963422848. The most observable from the northern winter
-is 149587255586055168 (RA 4.2h, 341 pc, archival LAMOST spectrum
-in hand). The top scorer carries a flag: Gaia's NSS mass lower
-bound for it is 0.57 Msun, which deprioritizes but does not exclude
-a black hole. The DR3-era favorite, 2174128495546481408 (coherent
--50 to -140 km/s epoch-RV swing, flat photometry), rescores 0.79 in
-DR4 but falls outside the giant cuts (log g = 3.64); it remains of
-interest.
+RV range is the trimmed epoch-RV range. Two targets have no
+`vari_rad_vel_statistics` entry, so that cell is blank. Their
+selection used `rv_amplitude_robust` instead (70.2 and 47.9 km/s).
 
-## How much to trust it
+The cleanest profiles are 4517581502584265088, 1978830628881236608,
+and 4202559665880913024. Their Gaia and ZTF photometry is flat and
+they carry no catalog flags. The best northern winter target is
+149587255586055168 (RA 4.2h, about 341 pc by parallax, archival
+LAMOST spectrum in hand). Its photometric distance is larger, so
+the distance is unsettled. The top scorer carries a flag. Gaia's
+NSS mass lower bound for it is 0.57 Msun. That deprioritizes it
+but does not exclude a black hole.
 
-- Known systems rank sensibly: Gaia BH2 scores 0.54, BH1 0.36
-  (outside the giants design), refuted candidates ~0.000-0.005.
-- Injection-recovery is self-consistency only; the simulation
-  shares the model's assumptions.
-- Against Mueller-Horn et al. 2026 (A&A 709, A62), an independent
-  red-giant search, overlap is small (different selection) but
-  agreeing where both looked.
-- Most candidates will still be ordinary binaries, triples, or
-  variable giants. That is what follow-up spectroscopy is for.
+## Validation
+
+The known-binary test checks the dark-versus-luminous branch
+directly in DR4 (`known_binary_test_dr4.py`). We scored 36 systems
+from the same giants sample with known stellar-mass companions
+(0.3 to 3.0 Msun, from `gaiadr4.nss_masses`). Their median score
+was 0.090. None scored above 0.5. The maximum was 0.419. The 11
+candidates score 0.63 to 0.93. They sit clear of every known
+luminous binary in the test.
+
+Known black holes cannot be scored the same way. For 25 of the 26
+named systems in `gaiadr4.bh_two_body_orbit`, RUWE and astrometric
+excess noise are null because Gaia's orbital solution absorbs the
+wobble. A sensitivity scoring with the measured photocenter
+semimajor axis gives a median of 0.944 for the 13 with RV data.
+That uses a better observable than the pipeline proxy, so it tests
+the scoring branch rather than end-to-end recall. Full design and
+caveats are in `VETTING.md`.
+
+Most candidates will still be ordinary binaries, triples, or
+variable giants. That is what follow-up spectroscopy is for.
 
 ## Next steps
 
-1. Spectroscopic follow-up of the cleanest, best-placed candidates
-   (one epoch each is already decisive against many alternatives).
-2. Epoch-RV fitting where archive data allow; formal mass-function
+1. Spectroscopic follow-up of the cleanest, best-placed candidates.
+   One epoch each is already decisive against many alternatives.
+2. Epoch-RV fitting where archive data allow. Formal mass-function
    posteriors with eccentricity marginalisation.
-3. Model improvements: physical priors, eccentricity/inclination
-   marginalisation.
+3. Model improvements: physical priors, and eccentricity and
+   inclination marginalisation.
 
 ## Repository guide
 
-- `score_dr4.py`, `rescore_dr4.py` — DR4 scoring (the latter with
-  the trimmed-RV-range correction).
+- `giants_dr4.py`, `aip_fetch.py`, `tap.py` — DR4 data access.
+- `score_dr4.py` — initial DR4 scoring.
+- `rescore_dr4.py` — rescoring with the trimmed-RV-range correction.
 - `vet_dr4.py`, `vet_dr4_vsx_spectra.py` — candidate vetting.
+- `known_binary_test_dr4.py`, `known_binary_test_dr4.csv` —
+  known-binary validation.
 - `final11_deep_vet.csv` — the 11 survivors with vetting data.
-- `VETTING.md` — dated vetting log. `PAPER.md` — draft note.
-- DR3-era scripts: `pipeline.py` (astrometric), `sb1.py`,
-  `giants.py`, `forward2.py`, `followup.py`.
+- `VETTING.md` — dated vetting log. DR4 sections are current.
+- `PAPER.md` — draft note outline.
+- `docs/dr3-history.md` — the superseded DR3 era, kept for record.
 
 Practical notes: Gaia TAP sync truncates silently at 16,385 rows,
-so queries are chunked; POST, not GET, for long source_id lists;
-use the CfA VizieR/SIMBAD mirrors when CDS is down; Gaia@AIP
-(gaia.aip.de) mirrors the full DR4 with a free account, though its
-result downloads are intermittent.
+so queries are chunked. Use POST, not GET, for long source_id
+lists. Use the CfA VizieR and SIMBAD mirrors when CDS is down.
+Gaia@AIP (gaia.aip.de) mirrors the full DR4 with a free account,
+though its result downloads are intermittent.
+
+## History
+
+The project started on Gaia DR3 in December 2026, days before the
+DR4 rerun. That work is superseded. It is summarized in
+[docs/dr3-history.md](docs/dr3-history.md), with the full dated log
+in `VETTING.md`.

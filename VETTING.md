@@ -1,4 +1,11 @@
-# Stage 2 vetting — 2026-12-08
+# Vetting log
+
+This is a dated log, kept as written. Sections from
+"DR4 rerun and rescoring (2026-12-11/12)" onward are current.
+Earlier sections are the DR3-era record and are superseded.
+See `docs/dr3-history.md` for a summary of that era.
+
+## Stage 2 vetting — 2026-12-08
 
 | source_id | f (Msun) | P (d) | verdict |
 |---|---|---|---|
@@ -173,3 +180,43 @@ before and three nights after. The star stays in the
 clean-profile group. (Other stars in the same exposures were not
 checked, so this is strong evidence, not proof of a field-wide
 cause.)
+
+## Known-binary validation in DR4 (2026-12-15)
+Design (`known_binary_test_dr4.py`, output `known_binary_test_dr4.csv`):
+forward2 scoring identical to `rescore_dr4.py` (trimmed RV range where
+available, measured astrometric excess noise). Positives: the 26
+confidence_level=1 named systems in `gaiadr4.bh_two_body_orbit` (the
+other 100 rows are lower-confidence or refuted, so they are not clean
+positives). Negatives: our 1,335 scored DR4 giants intersected with
+`gaiadr4.nss_masses`, keeping 0.3 < m2_lower and m2_upper < 3.0 Msun
+(stellar-mass companion): 36 systems, in-selection by construction;
+13 of 36 also have fluxratio_lower > 0.01.
+
+Key structural finding: 25/26 positives have null RUWE and null
+astrometric_excess_noise in `gaiadr4.gaia_source` — the NSS orbital
+solution absorbs the wobble, so known BHs would not enter our
+RUWE-selected pipeline at all, and only 1/26 (Gaia-BH3) is inside the
+giants selection (log g<3.5, Teff<5500, G<13, parallax 1-20 mas).
+13/26 also lack any RV amplitude (faint / no RVS). Pipeline-input
+scoring is therefore possible for only 1 positive (Gaia-BH4, score
+~0; 1.9-day period, far outside the model's design regime).
+
+Sensitivity scoring: for the 13 positives with an RV amplitude,
+substituting the measured photocenter semi-major axis
+(`semi_major_axis`) for a0_obs gives median score 0.944
+(IQR 0.906-0.988), 11/13 > 0.5 and > 0.63. The two low scorers are
+Gaia-BH4 (~0) and Gaia-BH17 (0.29, 21.6-day period, hot primary).
+Negatives score median 0.090 (IQR 0.044-0.153), 0/36 > 0.5,
+max 0.419; fluxratio-confirmed subset median 0.119, 0/13 > 0.5.
+Our final 11 (0.63-0.93) sit with the sensitivity-scored positives
+and clear of every negative.
+
+Caveats: scores are rankings, not calibrated probabilities. The
+positive sensitivity score uses a different (better) a0 observable
+than the pipeline's excess-noise proxy, and positives are mostly
+outside the giants selection, so this tests the dark-vs-luminous
+branch, not end-to-end pipeline recall. Negatives are conditioned on
+passing our RUWE/RV cuts and on having an NSS mass solution, which
+may not represent all luminous binaries. Within those limits, the
+branch discriminates: known BHs score high, known stellar companions
+in the same giants sample score low, with no overlap above 0.5.

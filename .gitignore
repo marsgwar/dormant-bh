@@ -12,3 +12,14 @@ apxp_batches/
 rvs_dr4_batches/
 followup_list_dr4_precross.csv
 *.parquet
+
+# Local-only outreach and email material
+AAVSO_*.md
+BAA_*.md
+NOIRLAB_*.md
+OUTREACH.md
+aavso_*.csv
+aavso_*.pdf
+aavso_*.png
+aavso_target_links.txt
+observing_shortlist_dr4_rescored.md

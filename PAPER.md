@@ -15,18 +15,22 @@ After vetting against bright neighbors, SIMBAD, the VSX variable
 catalog, archival spectra, Gaia/ZTF photometry, and WISE colors,
 11 candidates remain, none in Gaia's DR4 black-hole table. The
 cleanest show flat photometry at the 0.02 mag level over thousands
-of ZTF epochs. These are follow-up targets, not detections;
-spectroscopy will decide.
+of ZTF epochs. As a control, 36 systems from the same giants
+sample with known stellar-mass companions score a median of 0.090,
+none above 0.5, against 0.63 to 0.93 for the candidates. These
+are follow-up targets, not detections. Spectroscopy will decide.
 
 ## Sections
 1. Introduction: dormant BH census (Gaia BH1-BH27), why giants
 2. Selection and scoring: cuts, forward model, validation
-   (BH1/BH2 recovery, refuted candidates score low,
-   Mueller-Horn et al. 2026 comparison)
+   (known-binary test in DR4 with 36 stellar-companion systems
+   at median score 0.090 and none above 0.5, known-BH sensitivity
+   scoring caveat, Mueller-Horn et al. 2026 comparison)
 3. The rv_amplitude_robust problem: evidence and correction
 4. Vetting funnel: 60,323 -> 25,059 -> 1,335 -> 82 -> 49 -> 40 -> 11
-5. The 11 candidates: table and per-star notes; the DR3-era
-   candidate 2174128495546481408 as a worked example
+5. The 11 candidates: table and per-star notes.
+   2174128495546481408 as a worked example (rescores 0.79 in DR4,
+   outside the giant cuts at log g = 3.64)
 6. Discussion: false-positive channels, what one spectrum decides,
    observing windows
 7. Acknowledgments: Gaia, Gaia@AIP, ASAS-SN, ZTF, PanSTARRS, WISE,
