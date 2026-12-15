@@ -80,7 +80,7 @@ but does not exclude a black hole.
 ## Validation
 
 The known-binary test checks the dark-versus-luminous branch
-directly in DR4 (`known_binary_test_dr4.py`). We scored 36 systems
+directly in DR4 (`scripts/known_binary_test_dr4.py`). We scored 36 systems
 from the same giants sample with known stellar-mass companions
 (0.3 to 3.0 Msun, from `gaiadr4.nss_masses`). Their median score
 was 0.090. None scored above 0.5. The maximum was 0.419. The 11
@@ -110,13 +110,22 @@ variable giants. That is what follow-up spectroscopy is for.
 
 ## Repository guide
 
-- `giants_dr4.py`, `aip_fetch.py`, `tap.py` — DR4 data access.
-- `score_dr4.py` — initial DR4 scoring.
-- `rescore_dr4.py` — rescoring with the trimmed-RV-range correction.
-- `vet_dr4.py`, `vet_dr4_vsx_spectra.py` — candidate vetting.
-- `known_binary_test_dr4.py`, `known_binary_test_dr4.csv` —
-  known-binary validation.
-- `final11_deep_vet.csv` — the 11 survivors with vetting data.
+- `scripts/` — current DR4 and shared scripts. Run them from the
+  repository root. Tracked data files are read from and written to
+  `data/`. Large intermediates stay in the root and are gitignored.
+  - `scripts/giants_dr4.py`, `scripts/aip_fetch.py`, `scripts/tap.py`
+    — DR4 data access.
+  - `scripts/score_dr4.py` — initial DR4 scoring.
+  - `scripts/rescore_dr4.py` — rescoring with the trimmed-RV-range
+    correction.
+  - `scripts/vet_dr4.py`, `scripts/vet_dr4_vsx_spectra.py` —
+    candidate vetting.
+  - `scripts/known_binary_test_dr4.py` — known-binary validation.
+- `data/` — tracked data tables.
+  - `data/final11_deep_vet.csv` — the 11 survivors with vetting data.
+  - `data/known_binary_test_dr4.csv` — known-binary test output.
+  - `data/followup_list_dr4_rescored.csv` — rescored follow-up list.
+- `archive/dr3/` — superseded DR3 scripts and lists, kept for record.
 - `VETTING.md` — dated vetting log. DR4 sections are current.
 - `PAPER.md` — draft note outline.
 - `docs/dr3-history.md` — the superseded DR3 era, kept for record.

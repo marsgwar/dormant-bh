@@ -182,8 +182,9 @@ checked, so this is strong evidence, not proof of a field-wide
 cause.)
 
 ## Known-binary validation in DR4 (2026-12-15)
-Design (`known_binary_test_dr4.py`, output `known_binary_test_dr4.csv`):
-forward2 scoring identical to `rescore_dr4.py` (trimmed RV range where
+Design (`scripts/known_binary_test_dr4.py`, output
+`data/known_binary_test_dr4.csv`): forward2 scoring identical to
+`scripts/rescore_dr4.py` (trimmed RV range where
 available, measured astrometric excess noise). Positives: the 26
 confidence_level=1 named systems in `gaiadr4.bh_two_body_orbit` (the
 other 100 rows are lower-confidence or refuted, so they are not clean

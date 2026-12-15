@@ -23,7 +23,7 @@ et al.'s refuted sample.
 **RUWE plus RV-scatter giants.** 9,407 giants within 1 kpc had
 RUWE > 2 and `rv_amplitude_robust` > 10 km/s. A forward model
 scored them by comparing dark and luminous companion branches.
-After vetting, 28 candidates remained (`../followup_list.csv`).
+After vetting, 28 candidates remained (`../archive/dr3/followup_list.csv`).
 None is in Gaia DR4's black-hole table. Four appear in DR4
 `nss_masses` with lower limits of 0.26 to 0.96 Msun and were
 demoted. The list is superseded.
@@ -57,3 +57,7 @@ coherently from about -50 to -140 km/s. Its photometry is flat.
 It rescores 0.79 in DR4. It falls outside the DR4 giant cuts at
 log g = 3.64, so it is not in the final 11. It remains of interest
 for spectroscopy.
+
+Archived scripts in `../archive/dr3/` are historical. Some import
+`tap` from the current `scripts/` directory, so they no longer run
+standalone from the archive folder.
