@@ -96,6 +96,11 @@ That uses a better observable than the pipeline proxy, so it tests
 the scoring branch rather than end-to-end recall. Full design and
 caveats are in `VETTING.md`.
 
+A sensitivity test varied the scoring judgment calls one at a time.
+The ranking and the separation from known binaries held. Absolute
+score values moved, as expected for a ranking. See
+`docs/scoring-sensitivity.md`.
+
 Most candidates will still be ordinary binaries, triples, or
 variable giants. That is what follow-up spectroscopy is for.
 

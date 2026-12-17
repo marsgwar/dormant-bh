@@ -221,3 +221,18 @@ passing our RUWE/RV cuts and on having an NSS mass solution, which
 may not represent all luminous binaries. Within those limits, the
 branch discriminates: known BHs score high, known stellar companions
 in the same giants sample score low, with no overlap above 0.5.
+
+## Scoring sensitivity test (2026-12-16)
+Rescored all 1,335 giants and the 36 known stellar-companion
+negatives changing one judgment call at a time: likelihood scatter
+sigma 0.2/0.4/0.5 dex (baseline 0.3), period grid to 2,000 or
+10,000 d (baseline 5,000), luminous-branch exponent L = m^3.0 or
+m^4.0 (baseline m^3.5). Baseline reproduction matched stored
+final-11 scores exactly. Absolute scores move with sigma (final 11
+0.74-1.00 at 0.2, 0.47-0.68 at 0.5, only 6/11 above 0.5 there),
+confirming ranking, not probability. Separation holds: negatives
+stay below 0.5 in every version (max 0.343-0.487), final 11 above
+0.5 in all but sigma 0.5, median rank among the 1,335 stays 60-73.
+Full table in `docs/scoring-sensitivity.md`; data in
+`data/scoring_sensitivity.csv` and
+`data/scoring_sensitivity_final11.csv`.
