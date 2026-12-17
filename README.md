@@ -99,7 +99,9 @@ caveats are in `VETTING.md`.
 A sensitivity test varied the scoring judgment calls one at a time.
 The ranking and the separation from known binaries held. Absolute
 score values moved, as expected for a ranking. See
-`docs/scoring-sensitivity.md`.
+`docs/scoring-sensitivity.md`. A deflation check bounds the
+amplitude-inflation risk on the two candidates without epoch RV
+statistics. See `docs/rv-deflation-check.md`.
 
 Most candidates will still be ordinary binaries, triples, or
 variable giants. That is what follow-up spectroscopy is for.

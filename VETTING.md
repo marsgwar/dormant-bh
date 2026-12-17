@@ -236,3 +236,17 @@ stay below 0.5 in every version (max 0.343-0.487), final 11 above
 Full table in `docs/scoring-sensitivity.md`; data in
 `data/scoring_sensitivity.csv` and
 `data/scoring_sensitivity_final11.csv`.
+
+## RV deflation check (2026-12-17)
+Two final-11 targets, 6280469001210450816 and 3399225070121831424,
+have no epoch RV statistics, so their scores rest on
+`rv_amplitude_robust`, which is known to inflate. Rescored both
+with the exact forward model, deflating only the amplitude
+(baselines 0.818 and 0.674 reproduced). The other nine targets
+show amplitude-to-trimmed-range ratios of 1.00-1.30, median 1.09.
+At those levels both stay in. 6280469001210450816 is sturdy,
+above 0.5 until about 2.58x inflation. 3399225070121831424 is
+fragile, below 0.5 past about 1.59x, a level inside the wider
+sample tail. It is a winter target (RA 05 42), so one ground
+spectrum could check it soonest. Full note in
+`docs/rv-deflation-check.md`; data in `data/rv_deflation_check.csv`.
