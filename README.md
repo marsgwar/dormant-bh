@@ -111,7 +111,9 @@ amplitude-inflation risk on the two candidates without epoch RV
 statistics. See `docs/rv-deflation-check.md`. Keplerian fits to
 the epoch RVs find short periods and small mass functions for
 eight candidates, which weakens them. See
-`docs/epoch-rv-fits.md`.
+`docs/epoch-rv-fits.md`. Goodness-of-fit and grid-edge
+diagnostics show all 11 candidates fit the model well, with
+three best fits on grid edges. See `docs/goodness-of-fit.md`.
 
 Most candidates will still be ordinary binaries, triples, or
 variable giants. That is what follow-up spectroscopy is for.

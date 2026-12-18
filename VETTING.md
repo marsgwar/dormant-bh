@@ -334,3 +334,21 @@ and inclination are empty. RUWE and excess noise stay high.
 Gaia's solution does not explain the wobble. None of the 11
 is in `bh_two_body_orbit`, and the other 8 have no NSS entry
 at all. Gaia accepted no astrometric orbit for any of them.
+
+## Goodness-of-fit and grid-edge flags (2026-12-17)
+
+Added per-star diagnostics to the scoring (`docs/goodness-of-fit.md`,
+`data/scoring_diagnostics_final11.csv`,
+`data/scoring_diagnostics_giants.csv`,
+`scripts/scoring_diagnostics.py`). Scores reproduce exactly, max
+difference 1.4e-16. All 11 candidates fit well, chi2 0.001 to
+0.066, as expected with two observables and two parameters.
+Three best fits sit on grid edges: 4471086694883222400 at
+m2 = 30 Msun, and 6639689379969442176 and 5984199172160085504
+at P = 5,000 d. Of 149 giants scoring above 0.5, 139 fit well,
+9 marginal, 1 poor, and 46 have a best fit on a grid edge. The
+review's example 4040175782868657152 (RV range 757 km/s, score
+0.93) is marginal, chi2 2.75, at the grid corner. The top
+scorer overall, 4060286335988636672, scores 1.00 with a poor
+fit, chi2 4.28. Normalisation hides bad fits, as the review
+said.
