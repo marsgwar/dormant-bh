@@ -114,6 +114,11 @@ eight candidates, which weakens them. See
 `docs/epoch-rv-fits.md`. Goodness-of-fit and grid-edge
 diagnostics show all 11 candidates fit the model well, with
 three best fits on grid edges. See `docs/goodness-of-fit.md`.
+A matched control sample of 203 known SB1 binaries shows the
+false-positive rate rises steeply with RUWE: 5 of 30 controls at
+RUWE 10 or more score above 0.5. The score does not separate
+candidates from matched luminous binaries. See
+`docs/matched-controls.md`.
 
 Most candidates will still be ordinary binaries, triples, or
 variable giants. That is what follow-up spectroscopy is for.

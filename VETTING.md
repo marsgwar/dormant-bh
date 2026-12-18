@@ -352,3 +352,30 @@ review's example 4040175782868657152 (RV range 757 km/s, score
 scorer overall, 4060286335988636672, scores 1.00 with a poor
 fit, chi2 4.28. Normalisation hides bad fits, as the review
 said.
+
+## Matched control sample (2026-12-17)
+
+Built controls matched to the candidates, answering the review's
+unmatched-control criticism (`docs/matched-controls.md`,
+`data/matched_controls.csv`, `scripts/matched_controls.py`).
+Controls: 203 giants from the scored 1,335 with NSS SB1
+solutions and mass functions below 0.1 Msun, final 11 excluded.
+Epoch RVs fetched for all 203. Controls and candidates scored
+with the same amplitude, epoch range excluding min and max.
+Rescored that way, 3399225070121831424 drops to 0.21 and
+5984199172160085504 to 0.20.
+
+False-positive rate rises steeply with RUWE. All controls: 6 of
+203 above 0.5 (3.0%). RUWE 3-5: 0 of 111. RUWE 10 or more: 5 of
+30 (16.7%, 95% CI 7.3-33.6%), median score 0.329.
+Nearest-neighbour matched subset, 16 stars at median RUWE 17.2:
+4 of 16 above 0.5 (25%), median score 0.40, max 0.81. That max
+is a known SB1, period 18.8 d, mass function 0.026 Msun. It
+would rank second on the candidate list. Control score
+correlates with log RUWE at 0.71.
+
+Conclusion: the score does not separate candidates from matched
+luminous binaries. The original 36-negative separation was an
+artefact of low-RUWE controls. Matched samples are small and
+intervals wide. Controls also require clean NSS SB1 solutions,
+so the true contaminant rate could be higher.
