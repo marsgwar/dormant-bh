@@ -278,3 +278,41 @@ that have no ZTF coverage. The WISE columns in
 source table survives, so they are blanked rather than left
 wrong. The earlier WISE-colors check stands as logged, but its
 per-target values are not traceable in the tracked data.
+
+## Keplerian epoch-RV fits (2026-12-17)
+
+Fitted Keplerians to DR4 epoch RVs for the nine final-11 targets
+that have them (`scripts/fit_epoch_rv.py`,
+`docs/epoch-rv-fits.md`). Seven have clear short periods,
+3.3 to 9.5 days, far below the 50-day scoring grid floor.
+Mass functions are 0.003 to 0.091 Msun. Minimum companion
+masses are 0.18 to 0.54 Msun. Three fits match Gaia NSS SB1
+solutions closely in period, K, and mass function. The
+predicted photocenter orbit at minimum mass is 0.01 to
+0.05 mas, about 100 times smaller than the observed
+astrometric excess noise. The RV companion cannot cause the
+wobble. These seven look like close binaries in triples or
+blends. That weakens them badly as black-hole candidates.
+6639689379969442176 and 5984199172160085504 have no clear
+period. Their fits are degenerate at the eccentricity cap.
+6280469001210450816 and 3399225070121831424 have no epoch RVs
+and were skipped.
+
+## Epoch-RV fits for the two skipped targets (2026-12-17)
+
+Correction to the entry above. 6280469001210450816 and
+3399225070121831424 do have epoch RVs. DataLink returns 24 and
+22 epochs. They lack `vari_rad_vel_statistics` rows, which is
+why they were skipped. 6280469001210450816 fits at P 3.787 d,
+K 27.4 km/s, e 0.34, mass function 0.007 Msun, minimum
+companion 0.32 Msun. It joins the short-period group and is
+weakened the same way. Its `rv_amplitude_robust` equals the
+full epoch range, 70.2 km/s, ratio 1.08 against the trimmed
+range. 3399225070121831424 fits at P 37.5 d, K 28.8 km/s,
+e 0.89, mass function 0.009 Msun, minimum companion 0.37 Msun,
+but one epoch at -46.2 km/s carries the range. The other 20
+span -14.6 to +1.7 km/s. The fit is degenerate. Its robust
+amplitude also equals the full range, 47.9 km/s, ratio 3.47
+against the trimmed range, past the 1.59 deflation threshold.
+Updated count: eight weakened, three degenerate, none
+strengthened. See `docs/epoch-rv-fits.md`.

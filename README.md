@@ -108,7 +108,10 @@ The ranking and the separation from known binaries held. Absolute
 score values moved, as expected for a ranking. See
 `docs/scoring-sensitivity.md`. A deflation check bounds the
 amplitude-inflation risk on the two candidates without epoch RV
-statistics. See `docs/rv-deflation-check.md`.
+statistics. See `docs/rv-deflation-check.md`. Keplerian fits to
+the epoch RVs find short periods and small mass functions for
+eight candidates, which weakens them. See
+`docs/epoch-rv-fits.md`.
 
 Most candidates will still be ordinary binaries, triples, or
 variable giants. That is what follow-up spectroscopy is for.
