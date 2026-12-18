@@ -379,3 +379,40 @@ luminous binaries. The original 36-negative separation was an
 artefact of low-RUWE controls. Matched samples are small and
 intervals wide. Controls also require clean NSS SB1 solutions,
 so the true contaminant rate could be higher.
+
+## Project closed: null result (2026-12-17)
+
+The project is closed. No candidate survives.
+
+Summary of the final state. Epoch-RV Keplerian fits
+(`docs/epoch-rv-fits.md`) find eight of the 11 candidates are
+short-period SB1s, periods 3.3 to 9.5 days, mass functions
+0.003 to 0.091 Msun. Their predicted photocenter wobble is
+about 100 times smaller than the observed excess noise, so
+the RV companion does not cause the astrometric wobble.
+Two more candidates, 3399225070121831424 and
+5984199172160085504, drop to 0.21 and 0.20 under a consistent
+amplitude statistic. One, 6639689379969442176, is degenerate.
+Gaia accepted no astrometric orbit for any of the 11
+(`docs/nss-solutions.md`).
+
+Matched controls (`docs/matched-controls.md`) show why the
+list formed. At RUWE 10 or more, 5 of 30 known low-mass SB1
+binaries score above 0.5. Matched to the candidates, 4 of 16
+do. The score does not separate candidates from matched
+luminous binaries. The original 36-negative separation was an
+artefact of unmatched low-RUWE controls.
+
+README.md is rewritten as a completed search with a null
+result. PAPER.md is rewritten as a null-result note. The
+`mass_flame` column is documented in both as a computed
+estimate from GSP-Phot log g and radius, not a FLAME mass.
+Missing scripts are noted in the README repo guide: the
+sensitivity test, deflation check, ZTF and WISE pulls, and
+final-11 assembly have outputs in `data/` and `docs/` but no
+committed script.
+
+No further follow-up is planned. Spectroscopy outreach for
+this list is not warranted. A future search would need
+epoch-RV fitting and NSS mass-function cuts before scoring,
+and controls matched on RUWE.
