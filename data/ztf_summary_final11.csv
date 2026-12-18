@@ -1,0 +1,12 @@
+source_id,ztf_epochs,ztf_median_mag,ztf_mag_std,ztf_mag_range,note
+4471086694883222400,1013,12.844,0.124,0.717,all filters combined; std/range include outlier epochs
+6280469001210450816,0,,,,no ZTF coverage
+1978830628881236608,1726,12.59,0.365,0.901,all filters combined; std/range include outlier epochs
+4517581502584265088,1037,13.25,0.328,1.041,all filters combined; std/range include outlier epochs
+149587255586055168,0,,,,"no usable ZTF coverage; 1 stray epoch at mag 19.06 excluded (not the target, saturation/neighbor artifact)"
+1924615939585270784,0,,,,no ZTF coverage
+4202559665880913024,1045,12.743,0.335,2.53,all filters combined; std/range include outlier epochs
+3399225070121831424,0,,,,no ZTF coverage
+6639689379969442176,0,,,,no ZTF coverage
+5984199172160085504,0,,,,no ZTF coverage
+4314199815963422848,501,12.461,0.024,0.135,all filters combined; std/range include outlier epochs

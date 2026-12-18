@@ -250,3 +250,31 @@ fragile, below 0.5 past about 1.59x, a level inside the wider
 sample tail. It is a winter target (RA 05 42), so one ground
 spectrum could check it soonest. Full note in
 `docs/rv-deflation-check.md`; data in `data/rv_deflation_check.csv`.
+
+## Review fixes: NSS flagging and ZTF traceability (2026-12-17)
+An external review found two inconsistencies. Both are fixed here.
+First, three of the final 11 are in `gaiadr4.nss_masses`, not one:
+4471086694883222400 (m2_lower 0.57), 4517581502584265088 (0.30),
+149587255586055168 (0.36), verified in
+`data/followup_list_dr4.csv`. README and PAPER.md now flag all
+three. An nss_masses entry means Gaia has an orbital solution
+with a lower mass limit below 3 Msun. That deprioritizes a target
+but does not rule out a black hole. A near face-on orbit would
+reconcile the two.
+Second, the ZTF columns in `data/final11_deep_vet.csv` were
+misaligned by a float source_id merge. Only 3 of 11 rows were
+populated, and those values belonged to other stars. The columns
+are rebuilt by string source_id matching from the ZTF light
+curves. Five targets have real coverage: 1978830628881236608
+(1,726 epochs), 4517581502584265088 (1,037), 4202559665880913024
+(1,045), 4471086694883222400 (1,013), 4314199815963422848 (501).
+Six have none, recorded as 0 epochs, including
+149587255586055168, whose single stray epoch at mag 19.06 is not
+the target and is excluded. Summary in
+`data/ztf_summary_final11.csv`. This corrects the 2026-12-12
+entry above, which described ZTF variability for two targets
+that have no ZTF coverage. The WISE columns in
+`final11_deep_vet.csv` were misaligned the same way and no local
+source table survives, so they are blanked rather than left
+wrong. The earlier WISE-colors check stands as logged, but its
+per-target values are not traceable in the tracked data.

@@ -68,14 +68,21 @@ RV range is the trimmed epoch-RV range. Two targets have no
 `vari_rad_vel_statistics` entry, so that cell is blank. Their
 selection used `rv_amplitude_robust` instead (70.2 and 47.9 km/s).
 
-The cleanest profiles are 4517581502584265088, 1978830628881236608,
-and 4202559665880913024. Their Gaia and ZTF photometry is flat and
-they carry no catalog flags. The best northern winter target is
-149587255586055168 (RA 4.2h, about 341 pc by parallax, archival
-LAMOST spectrum in hand). Its photometric distance is larger, so
-the distance is unsettled. The top scorer carries a flag. Gaia's
-NSS mass lower bound for it is 0.57 Msun. That deprioritizes it
-but does not exclude a black hole.
+The cleanest photometric profiles are 4517581502584265088,
+1978830628881236608, and 4202559665880913024. Five of the 11 have
+ZTF coverage (501 to 1,726 epochs each). The other six have none.
+Per-target ZTF counts are in `data/ztf_summary_final11.csv`.
+
+Three of the 11 carry a catalog flag. They appear in Gaia's
+`gaiadr4.nss_masses` table: 4471086694883222400 (companion mass
+lower bound 0.57 Msun), 4517581502584265088 (0.30 Msun), and
+149587255586055168 (0.36 Msun). An entry there means Gaia has an
+orbital solution for the system, with a lower mass limit below
+3 Msun. That deprioritizes these three but does not rule out a
+black hole. A near face-on orbit would reconcile the two. The
+best northern winter target is 149587255586055168 (RA 4.2h, about
+341 pc by parallax, archival LAMOST spectrum in hand). Its
+photometric distance is larger, so the distance is unsettled.
 
 ## Validation
 
@@ -130,6 +137,7 @@ variable giants. That is what follow-up spectroscopy is for.
   - `scripts/known_binary_test_dr4.py` — known-binary validation.
 - `data/` — tracked data tables.
   - `data/final11_deep_vet.csv` — the 11 survivors with vetting data.
+  - `data/ztf_summary_final11.csv` — per-target ZTF coverage for the 11.
   - `data/known_binary_test_dr4.csv` — known-binary test output.
   - `data/followup_list_dr4_rescored.csv` — rescored follow-up list.
 - `archive/dr3/` — superseded DR3 scripts and lists, kept for record.

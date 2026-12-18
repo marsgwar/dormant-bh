@@ -13,9 +13,12 @@ DR4's rv_amplitude_robust is inflated for a subset of stars (up to
 11x the epoch-RV range) and rescore using trimmed epoch-RV ranges.
 After vetting against bright neighbors, SIMBAD, the VSX variable
 catalog, archival spectra, Gaia/ZTF photometry, and WISE colors,
-11 candidates remain, none in Gaia's DR4 black-hole table. The
-cleanest show flat photometry at the 0.02 mag level over thousands
-of ZTF epochs. As a control, 36 systems from the same giants
+11 candidates remain, none in Gaia's DR4 black-hole table. Three
+of the 11 appear in gaiadr4.nss_masses with companion mass lower
+bounds of 0.30 to 0.57 Msun, which deprioritizes them without
+ruling out a black hole. Five of the 11 have ZTF coverage, 501 to
+1,726 epochs each (data/ztf_summary_final11.csv). The other six
+have none. As a control, 36 systems from the same giants
 sample with known stellar-mass companions score a median of 0.090,
 none above 0.5, against 0.63 to 0.93 for the candidates. These
 are follow-up targets, not detections. Spectroscopy will decide.
