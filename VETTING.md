@@ -316,3 +316,21 @@ amplitude also equals the full range, 47.9 km/s, ratio 3.47
 against the trimmed range, past the 1.59 deflation threshold.
 Updated count: eight weakened, three degenerate, none
 strengthened. See `docs/epoch-rv-fits.md`.
+
+## NSS solutions for the final 11 (2026-12-17)
+
+Pulled `nss_two_body_orbit`, `nss_masses`, and
+`bh_two_body_orbit` for all 11 (`docs/nss-solutions.md`,
+`data/nss_solutions_final11.csv`). Only the 3 flagged stars
+have NSS entries, all SB1: 4471086694883222400 (P 6.429 d,
+K 51.6 km/s, mass function 0.091, m2_lower 0.57),
+4517581502584265088 (P 6.775 d, K 31.1, 0.018, 0.30), and
+149587255586055168 (P 5.351 d, K 36.5, 0.027, 0.36). They
+match our epoch-RV fits closely. `nss_masses` gives only a
+lower limit, method `SB1_M1`, no m2 or m2_upper, so NSS does
+not formally rule out 3 Msun. It would need sin i of 0.21 to
+0.36. The solutions are spectroscopic only. Semi-major axis
+and inclination are empty. RUWE and excess noise stay high.
+Gaia's solution does not explain the wobble. None of the 11
+is in `bh_two_body_orbit`, and the other 8 have no NSS entry
+at all. Gaia accepted no astrometric orbit for any of them.
